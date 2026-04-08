@@ -29,4 +29,4 @@ When I'm not at the terminal, you can find me:
 ---
 
 ### 📊 GitHub Stats
-![Franklin's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical)
+![Franklin's GitHub stats](https://github-readme-stats.vercel.app/api?username=FranklinHat&show_icons=true&theme=radical)
