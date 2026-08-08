@@ -8,17 +8,14 @@ I am a **Computer Science major** at the **University of Washington Tacoma** (Cl
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 
-* **Current Focus:** Deep diving into Advanced JavaScript, my **osu! project**, and preparing for the **JLPT N4**.
+* **Current Focus:** Coding (not vibe)
 * **Rig:** `RX 7800XT` | `i7-10700KF`
 
 ---
 
 ### 🎾 Beyond the Code
 When I'm not at the terminal, you can find me:
-* **On the Court:** Hitting with my Babolat Pure Aero Rafa.
-* **Niche Hobbies:** Practicing tricks on my fingerboard or yoyo.
-* **Gaming:** Playing classics on my modded New 3DS or grinding **osu!**.
-* **Music:** Listening to Kenshi Yonezu or Imperial Circus Dead Decadence.
+* **Filler:** On linked in
 
 ---
 
